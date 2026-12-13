@@ -194,7 +194,7 @@ const translations = {
 
     errConceptRequired: "프로젝트 핵심 광고 컨셉을 입력해 주세요.",
 
-    errConceptLength: "조금 더 작성해주십시오.",
+    errConceptLength: "조금 더 작성해 주십시오 (최소 10자 이상).",
 
     errCustomCategory: "맞춤형 프로젝트 카테고리를 지정해 주세요.",
 
@@ -432,7 +432,7 @@ const translations = {
 
     heroTitlePost: "VERARVO",
 
-    heroSubtitleMain: <>We create a new era with new AI technology.<br />Expensive models are no longer needed.</>,
+    heroSubtitleMain: <>We create a new era with new AI technology.<br />Stop spending big budgets on ad production.</>,
 
     heroSubtitleSub1: "High-quality advertising completed from a single brief.",
 
@@ -456,9 +456,9 @@ const translations = {
 
     aboutHandwriting: "Turning ideas into reality",
 
-    aboutTitlePre: "New Ads",
+    aboutTitlePre: "With New Technology,",
 
-    aboutTitleSpan: "Created with AI,",
+    aboutTitleSpan: "We Create Reality,",
 
     aboutTitlePost: "VERARVO",
 
@@ -480,15 +480,15 @@ const translations = {
 
     servicesTag: "CREATIVE ASSETS",
 
-    servicesTitlePre: "What VERARVO",
+    servicesTitlePre: "VERARVO",
 
-    servicesTitleSpan: "Create",
+    servicesTitleSpan: "Creations",
 
     servicesSubtitle: "Solve all your brand's advertising needs with our integrated AI-powered ad solutions.",
 
-    service1Name: "AI Video Ad Creation",
+    service1Name: "Product Advertising",
 
-    service1Desc: "High-quality video ads completed from a single text brief. AI handles filming, editing, and virtual model casting.",
+    service1Desc: "High-quality video ad production starting from your brief, crafted together with AI specialists.",
 
     service2Name: "Event & Exhibition Promo",
 
@@ -496,11 +496,11 @@ const translations = {
 
     service3Name: "Social Short-form Content",
 
-    service3Desc: "A bulk content creation solution for AI videos optimized for Instagram, TikTok, and YouTube Shorts.",
+    service3Desc: "We produce trendy vertical video ads optimized for short-form platforms like Instagram Reels, TikTok, and YouTube Shorts.",
 
     service4Name: "Virtual Models & Influencers",
 
-    service4Desc: "A one-stop solution for AI virtual model generation, character development, and campaigns.",
+    service4Desc: "We create custom virtual characters tailored to your brand's requests.",
 
     service5Name: "Interior & Furniture Projects",
 
@@ -596,7 +596,7 @@ const translations = {
 
     labelTimeline: "Target Completion Timeline",
 
-    btnPrevStrategy: "Core Strategy",
+    btnPrevStrategy: "Previous Step",
 
     btnGenerateConcepts: "Proceed to Delivery",
 
@@ -716,8 +716,6 @@ const translations = {
 
     contactNamePlaceholder: "John Doe / NewVera Korea",
 
-    contactNamePlaceholder: "John Doe / NewVera Korea",
-
     contactEmail: "Email Address",
 
     contactMessage: "Your Message",
@@ -728,9 +726,9 @@ const translations = {
 
     careersTag: "CAREERS",
 
-    careersTitlePre: "We are always waiting for creators with",
+    careersTitlePre: "You Are a Talent with New Senses.",
 
-    careersTitleSpan: "New Senses & Perspectives",
+    careersTitleSpan: "Join VERARVO Today",
 
     careersSubtitle: "Please submit your portfolio and resume together.",
 
@@ -2214,7 +2212,7 @@ const serviceDetailsData = {
 
       tag: "VIRTUAL MODEL",
 
-      desc: "Cast custom AI virtual ambassadors that represent your brand message perfectly, with zero licensing risk and 24/7 availability.",
+      desc: "Cast custom AI virtual ambassadors that represent your brand message perfectly, delivering consistent high-end looks 24/7 with zero licensing risk and no time or space constraints.",
 
       metrics: [
 
@@ -2260,7 +2258,7 @@ const serviceDetailsData = {
 
       tag: "INTERIOR",
 
-      desc: "Ultra-high definition virtual showroom and advertising visual solutions for high-end interior spaces and premium furniture brands. We perfectly reproduce product textures, fine wood grains, and the 3D depth of spaces under various lighting.",
+      desc: "Ultra-high definition virtual showroom and advertising visual solutions for high-end interior spaces and premium furniture brands. We perfectly reproduce product textures, fine leather grains, and the 3D depth of spaces under various lighting.",
 
       metrics: [
 
@@ -3448,7 +3446,7 @@ const processStepsData = {
 
       letter: "D",
 
-      title: "AI Production & Polish",
+      title: "Draft Review & Revisions",
 
       details: ["1st draft generation of AI video ads", "Feedback integration & 2nd draft polishing", "Final fine-tuning of high-res image & video assets"]
 
@@ -3626,6 +3624,37 @@ const processStepsData = {
 
 };
 
+const wizardOptionKoLabels = {
+  'E-commerce & Retail': '이커머스 & 리테일',
+  'SaaS & Technology': 'SaaS & 테크놀로지',
+  'Beauty & Lifestyle': '뷰티 & 라이프스타일',
+  'Food & Beverage': '식품 & 음료 (F&B)',
+  'Finance & Apps': '금융 & 앱 서비스',
+  'Conversions & Sales': '전환 및 매출 증대',
+  'Brand Awareness': '브랜드 인지도 향상',
+  'Lead Generation & Signups': '리드 확보 및 회원가입',
+  'Social Video Ads (Instagram/FB)': '소셜 비디오 광고 (인스타그램/페이스북)',
+  'YouTube Shorts & Videos': '유튜브 쇼츠 & 일반 영상',
+  'TikTok Viral Video Ads': '틱톡 바이럴 비디오 광고',
+  'Omni-channel Campaign': '옴니채널 통합 캠페인',
+  'Sophisticated & Premium': '세련되고 고급스러운',
+  'Energetic & Viral': '역동적이고 바이럴한',
+  'Emotional & Story-driven': '감성적이고 스토리텔링 중심',
+  'Starter ($1,000 - $3,000)': '스타터 ($1,000 - $3,000)',
+  'Growth ($3,000 - $10,000)': '그로스 ($3,000 - $10,000)',
+  'Enterprise ($10,000+)': '엔터프라이즈 ($10,000+)',
+  'Express (72 Hours)': '초고속 (72시간)',
+  'Standard (1 Week)': '표준 (1주)',
+  'Flexible (2+ Weeks)': '유연한 일정 (2주 이상)'
+};
+
+const getWizardOptionLabel = (val, lang) => {
+  if (lang === 'KO' && wizardOptionKoLabels[val]) {
+    return wizardOptionKoLabels[val];
+  }
+  return val;
+};
+
 const getInitialUrlState = () => {
 
   if (typeof window === 'undefined') return { view: 'landing', service: null };
@@ -3746,7 +3775,7 @@ function App() {
 
     if (!contactNameInput.trim() || !contactEmailInput.trim() || !contactMessageInput.trim()) {
 
-      alert('Please fill out all fields.');
+      alert(lang === 'KO' ? '모든 항목을 입력해 주세요.' : 'Please fill out all fields.');
 
       return;
 
@@ -3927,7 +3956,7 @@ function App() {
 
     if (careerForm.roles.length === 0 && (!careerForm.customRole || !careerForm.customRole.trim())) {
 
-      alert(translations[lang].careersJobsLabel + " 을(를) 선택하거나 입력해주세요.");
+      alert(lang === 'KO' ? `${translations[lang].careersJobsLabel} 을(를) 선택하거나 입력해주세요.` : `Please select or enter a ${translations[lang].careersJobsLabel.toLowerCase()}.`);
 
       return;
 
@@ -3935,7 +3964,7 @@ function App() {
 
     if (!careerForm.name || !careerForm.name.trim()) {
 
-      alert("Please fill in your name.");
+      alert(lang === 'KO' ? '이름을 입력해 주세요.' : 'Please fill in your name.');
 
       return;
 
@@ -4880,17 +4909,19 @@ function App() {
 
   const handleDownloadInfo = () => {
 
-    const categories = categoryPreset.map(item => item === 'CUSTOM' ? customCategory : item).join(', ');
+    const mapOpt = (item, customVal) => item === 'CUSTOM' ? customVal : getWizardOptionLabel(item, lang);
 
-    const goals = goalPreset.map(item => item === 'CUSTOM' ? customGoal : item).join(', ');
+    const categories = categoryPreset.map(item => mapOpt(item, customCategory)).join(', ');
 
-    const placements = placementsPreset.map(item => item === 'CUSTOM' ? customPlacements : item).join(', ');
+    const goals = goalPreset.map(item => mapOpt(item, customGoal)).join(', ');
 
-    const moods = moodPreset.map(item => item === 'CUSTOM' ? customMood : item).join(', ');
+    const placements = placementsPreset.map(item => mapOpt(item, customPlacements)).join(', ');
 
-    const budgets = budgetPreset.map(item => item === 'CUSTOM' ? customBudget : item).join(', ');
+    const moods = moodPreset.map(item => mapOpt(item, customMood)).join(', ');
 
-    const timelines = timelinePreset.map(item => item === 'CUSTOM' ? customTimeline : item).join(', ');
+    const budgets = budgetPreset.map(item => mapOpt(item, customBudget)).join(', ');
+
+    const timelines = timelinePreset.map(item => mapOpt(item, customTimeline)).join(', ');
 
     let content = '';
 
@@ -5220,7 +5251,7 @@ ${customConceptText}
     })
     .catch((err) => {
       console.error(err);
-      setErrorMsg('Unable to connect to the backend server. Please make sure the backend is running.');
+      setErrorMsg(lang === 'KO' ? '백엔드 서버에 연결할 수 없습니다. 서버가 실행 중인지 확인해 주세요.' : 'Unable to connect to the backend server. Please make sure the backend is running.');
       setLoading(false);
       setStep(1);
     });
@@ -5317,7 +5348,7 @@ ${customConceptText}
 
       console.error(err);
 
-      setErrorMsg('An error occurred while saving the concept or generating assets.');
+      setErrorMsg(lang === 'KO' ? '컨셉을 저장하거나 에셋을 생성하는 중 오류가 발생했습니다.' : 'An error occurred while saving the concept or generating assets.');
 
     } finally {
 
@@ -6139,7 +6170,7 @@ ${customConceptText}
 
                     <h3 className="spec-card-title" style={{ fontSize: '0.85rem', color: 'var(--gold)', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '2rem', fontWeight: '600' }}>
 
-                      {lang === 'KO' ? '핵심 제작 포인트' : lang === 'EN' ? 'Key Features' : lang === 'JP' ? '制作ポイント' : lang === 'CN' ? '核心制作特点' : 'Các tính năng chính'}
+                      {lang === 'KO' ? '핵심 제작 포인트' : lang === 'EN' ? 'Key Features' : lang === 'JA' ? '制作ポイント' : lang === 'ZH' ? '核心制作特点' : 'Các tính năng chính'}
 
                     </h3>
 
@@ -6510,11 +6541,11 @@ ${customConceptText}
 
                         <Upload size={36} style={{ color: 'var(--gold)', marginBottom: '12px' }} />
 
-                        <div style={{ fontSize: '1.2rem', fontWeight: '600', color: '#ffffff' }}>Upload</div>
+                        <div style={{ fontSize: '1.2rem', fontWeight: '600', color: '#ffffff' }}>{lang === 'KO' ? '업로드' : 'Upload'}</div>
 
                         <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '4px' }}>
 
-                          {careerForm.portfolio ? careerForm.portfolio.name : 'Drag and drop file here'}
+                          {careerForm.portfolio ? careerForm.portfolio.name : (lang === 'KO' ? '파일을 이곳에 드래그하거나 클릭하세요' : 'Drag and drop file here')}
 
                         </div>
 
@@ -6584,11 +6615,11 @@ ${customConceptText}
 
                         <Upload size={36} style={{ color: 'var(--gold)', marginBottom: '12px' }} />
 
-                        <div style={{ fontSize: '1.2rem', fontWeight: '600', color: '#ffffff' }}>Upload</div>
+                        <div style={{ fontSize: '1.2rem', fontWeight: '600', color: '#ffffff' }}>{lang === 'KO' ? '업로드' : 'Upload'}</div>
 
                         <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '4px' }}>
 
-                          {careerForm.resume ? careerForm.resume.name : 'Drag and drop file here'}
+                          {careerForm.resume ? careerForm.resume.name : (lang === 'KO' ? '파일을 이곳에 드래그하거나 클릭하세요' : 'Drag and drop file here')}
 
                         </div>
 
@@ -6650,7 +6681,7 @@ ${customConceptText}
 
                   >
 
-                    {careerSubmitting ? '제출 중...' : translations[lang].careersSubmitBtn} <Sparkles size={16} />
+                    {careerSubmitting ? (lang === 'KO' ? '제출 중...' : 'Submitting...') : translations[lang].careersSubmitBtn} <Sparkles size={16} />
 
                   </button>
 
@@ -6808,8 +6839,8 @@ ${customConceptText}
 
                     {isMobile && (
                       <div className="hero-actions mobile-only" style={{ display: 'flex', gap: '0.8rem', width: '100%', marginTop: '2rem' }}>
-                        <button className="btn-gold-fill" style={{ flex: 1, padding: '1rem', background: 'var(--gold)', color: '#000', border: 'none', fontWeight: 'bold', fontSize: '1rem' }} onClick={handleCreateNewProject}>프로젝트 시작</button>
-                        <button className="btn-dark-outline" style={{ flex: 1, padding: '1rem', background: 'transparent', color: '#fff', border: '1px solid rgba(255,255,255,0.3)', fontWeight: 'bold', fontSize: '1rem' }} onClick={(e) => handleNavClick(e, 'services')}>서비스 보기</button>
+                        <button className="btn-gold-fill" style={{ flex: 1, padding: '1rem', background: 'var(--gold)', color: '#000', border: 'none', fontWeight: 'bold', fontSize: '1rem' }} onClick={handleCreateNewProject}>{translations[lang].btnStartProjectAction}</button>
+                        <button className="btn-dark-outline" style={{ flex: 1, padding: '1rem', background: 'transparent', color: '#fff', border: '1px solid rgba(255,255,255,0.3)', fontWeight: 'bold', fontSize: '1rem' }} onClick={(e) => handleNavClick(e, 'services')}>{translations[lang].btnExploreServices}</button>
                       </div>
                     )}
 
@@ -7609,7 +7640,7 @@ ${customConceptText}
 
                         onChange={(e) => setContactMessageInput(e.target.value)}
 
-                        placeholder="문의하실 내용을 입력해 주세요..."
+                        placeholder={lang === 'KO' ? "문의하실 내용을 입력해 주세요..." : "Please enter your inquiry details..."}
 
                         style={{ minHeight: '150px' }}
 
@@ -7781,7 +7812,7 @@ ${customConceptText}
 
                           >
 
-                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{cat}</span>
+                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{getWizardOptionLabel(cat, lang)}</span>
 
                           </div>
 
@@ -7823,7 +7854,7 @@ ${customConceptText}
 
                             className={`form-control ${formErrors.category ? 'is-invalid' : ''}`} 
 
-                            placeholder="Type your custom industry / category..." 
+                            placeholder={lang === 'KO' ? "맞춤형 산업군 / 카테고리를 입력해 주세요..." : "Type your custom industry / category..."} 
 
                             value={customCategory}
 
@@ -7887,7 +7918,7 @@ ${customConceptText}
 
                           >
 
-                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{goal}</span>
+                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{getWizardOptionLabel(goal, lang)}</span>
 
                           </div>
 
@@ -7929,7 +7960,7 @@ ${customConceptText}
 
                             className={`form-control ${formErrors.goal ? 'is-invalid' : ''}`} 
 
-                            placeholder="Type your custom campaign goal..." 
+                            placeholder={lang === 'KO' ? "맞춤형 프로젝트 목적을 입력해 주세요..." : "Type your custom campaign goal..."} 
 
                             value={customGoal}
 
@@ -7993,7 +8024,7 @@ ${customConceptText}
 
                           >
 
-                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{placement}</span>
+                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{getWizardOptionLabel(placement, lang)}</span>
 
                           </div>
 
@@ -8035,7 +8066,7 @@ ${customConceptText}
 
                             className={`form-control ${formErrors.placements ? 'is-invalid' : ''}`} 
 
-                            placeholder="Type your custom channels or formats..." 
+                            placeholder={lang === 'KO' ? "맞춤형 배포 채널 또는 포맷을 입력해 주세요..." : "Type your custom channels or formats..."} 
 
                             value={customPlacements}
 
@@ -8329,7 +8360,7 @@ ${customConceptText}
 
                           >
 
-                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{m}</span>
+                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{getWizardOptionLabel(m, lang)}</span>
 
                           </div>
 
@@ -8367,7 +8398,7 @@ ${customConceptText}
 
                           className={`form-control ${formErrors.mood ? 'is-invalid' : ''}`} 
 
-                          placeholder="Type your custom creative mood..." 
+                          placeholder={lang === 'KO' ? "맞춤형 광고 무드를 입력해 주세요..." : "Type your custom creative mood..."} 
 
                           value={customMood}
 
@@ -8429,7 +8460,7 @@ ${customConceptText}
 
                           >
 
-                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{b}</span>
+                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{getWizardOptionLabel(b, lang)}</span>
 
                           </div>
 
@@ -8467,7 +8498,7 @@ ${customConceptText}
 
                           className={`form-control ${formErrors.budget ? 'is-invalid' : ''}`} 
 
-                          placeholder="Type your custom budget tier..." 
+                          placeholder={lang === 'KO' ? "맞춤형 예산 범위를 입력해 주세요..." : "Type your custom budget tier..."} 
 
                           value={customBudget}
 
@@ -8529,7 +8560,7 @@ ${customConceptText}
 
                           >
 
-                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{t}</span>
+                            <span className="select-card-title" style={{ fontSize: '0.85rem' }}>{getWizardOptionLabel(t, lang)}</span>
 
                           </div>
 
@@ -8567,7 +8598,7 @@ ${customConceptText}
 
                           className={`form-control ${formErrors.timeline ? 'is-invalid' : ''}`} 
 
-                          placeholder="Type your custom delivery deadline..." 
+                          placeholder={lang === 'KO' ? "맞춤형 완료 일정을 입력해 주세요..." : "Type your custom delivery deadline..."} 
 
                           value={customTimeline}
 
@@ -9131,9 +9162,9 @@ ${customConceptText}
 
                         <>
 
-                          The high-resolution 4K video ads, 4-panel storyboard sequences, and multi-format media guidelines package (.zip) have been successfully compiled.<br />
+                          At VERARVO, we will carefully consider your valuable ideas and deliver the highest quality results.<br />
 
-                          A full project report with download links has been dispatched to your email: <strong style={{ color: 'var(--gold)', fontWeight: 600 }}>{email}</strong>.
+                          Your completed production will be sent to <strong style={{ color: 'var(--gold)', fontWeight: 600 }}>{email}</strong> as soon as it is finished. Thank you sincerely for trusting VERARVO with your project.
 
                         </>
 
@@ -9419,7 +9450,7 @@ ${customConceptText}
 
                                   }}>
 
-                                    {val}
+                                    {getWizardOptionLabel(val, lang)}
 
                                   </span>
 
@@ -9497,9 +9528,17 @@ ${customConceptText}
 
             <p style={{ margin: '0.2rem 0', fontSize: '0.82rem', color: 'rgba(255, 255, 255, 0.6)', lineHeight: '1.4', fontWeight: 300 }}>
 
-              Contact us today to discuss your next campaign<br />
-
-              and turn bold ideas into powerful AI-driven advertising.
+              {lang === 'KO' ? (
+                <>
+                  다음 캠페인에 대해 지금 문의하세요.<br />
+                  대담한 아이디어를 강력한 AI 기반 광고로 실현해 드립니다.
+                </>
+              ) : (
+                <>
+                  Contact us today to discuss your next campaign<br />
+                  and turn bold ideas into powerful AI-driven advertising.
+                </>
+              )}
 
             </p>
 
@@ -9520,14 +9559,6 @@ ${customConceptText}
                   <path d="M22.125 0H1.875C.839 0 0 .84 0 1.875v20.25C0 23.161.84 24 1.875 24h20.25C23.161 24 24 23.16 24 22.125V1.875C24 .839 23.16 0 22.125 0zM12 18.75c-.591 0-1.17-.041-1.732-.12-.562.396-3.813 2.679-4.12 2.722 0 0-.125.049-.232-.014s-.088-.229-.088-.229c.032-.22.843-3.018.992-3.533-2.745-1.36-4.57-3.769-4.57-6.513 0-4.246 4.365-7.688 9.75-7.688s9.75 3.442 9.75 7.688c0 4.245-4.365 7.687-9.75 7.687zM8.05 9.867h-.878v3.342c0 .296-.252.537-.563.537s-.562-.24-.562-.537V9.867h-.878a.552.552 0 0 1 0-1.101h2.88a.552.552 0 0 1 0 1.101zm10.987 2.957a.558.558 0 0 1 .109.417.559.559 0 0 1-.219.37.557.557 0 0 1-.338.114.558.558 0 0 1-.45-.224l-1.319-1.747-.195.195v1.227a.564.564 0 0 1-.562.563.563.563 0 0 1-.563-.563V9.328a.563.563 0 0 1 1.125 0v1.21l1.57-1.57a.437.437 0 0 1 .311-.126c.14 0 .282.061.388.167a.555.555 0 0 1 .165.356.438.438 0 0 1-.124.343l-1.282 1.281 1.385 1.835zm-8.35-3.502c-.095-.27-.383-.548-.75-.556-.366.008-.654.286-.749.555l-1.345 3.541c-.171.53-.022.728.133.8a.857.857 0 0 0 .357.077c.235 0 .414-.095.468-.248l.279-.73h1.715l.279.73c.054.153.233.248.468.248a.86.86 0 0 0 .357-.078c.155-.071.304-.268.133-.8l-1.345-3.54zm-1.311 2.443.562-1.596.561 1.596H9.376zm5.905 1.383a.528.528 0 0 1-.539.516h-1.804a.528.528 0 0 1-.54-.516v-3.82c0-.31.258-.562.575-.562s.574.252.574.562v3.305h1.195c.297 0 .54.231.54.515z" />
 
                 </svg>
-
-              </a>
-
-              {/* X */}
-
-              <a href="https://x.com/VERARVO" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255,255,255,0.5)', transition: 'color 0.2s', display: 'flex', alignItems: 'center' }} onMouseEnter={(e) => e.currentTarget.style.color = '#FACC15'} onMouseLeave={(e) => e.currentTarget.style.color = 'rgba(255,255,255,0.5)'}>
-
-                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
 
               </a>
 

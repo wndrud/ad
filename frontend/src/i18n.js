@@ -3,7 +3,7 @@ export const TRANSLATIONS = {
     langCode: 'EN',
     langName: 'English',
     hero: {
-      tagline: 'AI ADVERTISING & CREATIVE AGENCY',
+      tagline: 'NEXT-GEN AI ADVERTISING & CREATIVE AGENCY',
       titleMain: 'VERARVO',
       titleLine2: 'REIMAGINING',
       titleLine3: 'THE UNREAL',
@@ -78,7 +78,7 @@ export const TRANSLATIONS = {
       tag: 'DIFFERENTIATORS',
       titleSharp: 'WHY',
       titleSerif: 'VERARVO?',
-      subtitle: 'Not just an agency. We are your unfair competitive advantage.',
+      subtitle: 'We are your unfair competitive advantage.',
       items: [
         {
           num: '01',
@@ -150,8 +150,8 @@ export const TRANSLATIONS = {
     },
     inquiry: {
       ctaTitle1: 'READY TO CREATE',
-      ctaTitle2: 'CONTENT THAT',
-      ctaTitleYellow: 'CANNOT BE IGNORED?',
+      ctaTitle2: 'REALISTIC',
+      ctaTitleYellow: 'AI CONTENT?',
       ctaSubLine1: 'First deliverables in 48-72 hours. No studio overhead.',
       ctaSubLine2: '100% commercial rights.',
       cardHead: 'PROJECT INQUIRY',
@@ -174,7 +174,7 @@ export const TRANSLATIONS = {
       submitBtn: 'REQUEST YOUR PROPOSAL',
       submittingBtn: 'SUBMITTING...',
       successTitle: 'Your proposal request has been received!',
-      successDesc: 'Our dedicated account manager will review your project details and respond within 24 hours.',
+      successDesc: 'Our dedicated creative director will review your project details and respond within 24 hours.',
       sendAnotherBtn: 'SUBMIT ANOTHER INQUIRY'
     },
     footer: {
