@@ -1924,7 +1924,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "이벤트 하이라이트 홍보 시안 (16:9)", url: "/5644237-uhd_4096_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "이벤트 하이라이트 홍보 시안 (16:9)", url: "/amuri 1.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "인스타그램 릴스 전용 쇼츠 시안 (9:16)", url: "/12053133_1080_1920_30fps.mp4", rotate: false }
 
@@ -2152,7 +2152,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "Event Highlight Promo (16:9)", url: "/5644237-uhd_4096_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "Event Highlight Promo (16:9)", url: "/amuri 1.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "Instagram Reels Shortform (9:16)", url: "/12053133_1080_1920_30fps.mp4", rotate: false }
 
@@ -2380,7 +2380,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "活动精彩瞬间宣传样片 (16:9)", url: "/5644237-uhd_4096_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "活动精彩瞬间宣传样片 (16:9)", url: "/amuri 1.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "Instagram Reels 专属短视频样片 (9/16)", url: "/12053133_1080_1920_30fps.mp4", rotate: false }
 
@@ -2608,7 +2608,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "イベントハイライトプロモーション試案 (16:9)", url: "/5644237-uhd_4096_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "イベントハイライトプロモーション試案 (16:9)", url: "/amuri 1.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "Instagramリール専用ショート試案 (9:16)", url: "/12053133_1080_1920_30fps.mp4", rotate: false }
 
@@ -2836,7 +2836,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "Video Điểm nhấn Sự kiện (16:9)", url: "/5644237-uhd_4096_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "Video Điểm nhấn Sự kiện (16:9)", url: "/amuri 1.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "Video Ngắn Reels/TikTok (9:16)", url: "/12053133_1080_1920_30fps.mp4", rotate: false }
 
