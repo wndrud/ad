@@ -1878,7 +1878,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "가로로 긴 직사각형 영상 (16:9)", placeholderText: "가로로 긴 직사각형 영상 (16:9)", url: "/3763027-uhd_3840_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "가로로 긴 직사각형 영상 (16:9)", placeholderText: "가로로 긴 직사각형 영상 (16:9)", url: "/1b.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "세로로 긴 직사각형 영상 (9:16)", placeholderText: "세로로 긴 직사각형 영상 (9:16)", url: "/A.mp4", rotate: false }
 
@@ -2106,7 +2106,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "Horizontal Wide Video (16:9)", placeholderText: "Horizontal Wide Video (16:9)", url: "/3763027-uhd_3840_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "Horizontal Wide Video (16:9)", placeholderText: "Horizontal Wide Video (16:9)", url: "/1b.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "Vertical Long Video (9:16)", placeholderText: "Vertical Long Video (9:16)", url: "/A.mp4", rotate: false }
 
@@ -2334,7 +2334,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "横屏广告样片 (16:9)", placeholderText: "横屏广告样片 (16:9)", url: "/3763027-uhd_3840_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "横屏广告样片 (16:9)", placeholderText: "横屏广告样片 (16:9)", url: "/1b.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "竖屏广告样片 (9:16)", placeholderText: "竖屏广告样片 (9:16)", url: "/A.mp4", rotate: false }
 
@@ -2562,7 +2562,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "横型ワイド動画 (16:9)", placeholderText: "横型ワイド動画 (16:9)", url: "/3763027-uhd_3840_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "横型ワイド動画 (16:9)", placeholderText: "横型ワイド動画 (16:9)", url: "/1b.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "縦型動画 (9:16)", placeholderText: "縦型動画 (9:16)", url: "/A.mp4", rotate: false }
 
@@ -2790,7 +2790,7 @@ const serviceDetailsData = {
 
       media: [
 
-        { type: "video", aspectRatio: "16/9", title: "Video Ngang Rộng (16:9)", placeholderText: "Video Ngang Rộng (16:9)", url: "/3763027-uhd_3840_2160_25fps.mp4" },
+        { type: "video", aspectRatio: "16/9", title: "Video Ngang Rộng (16:9)", placeholderText: "Video Ngang Rộng (16:9)", url: "/1b.mp4" },
 
         { type: "video", aspectRatio: "9/16", title: "Video Dọc Dài (9:16)", placeholderText: "Video Dọc Dài (9:16)", url: "/A.mp4", rotate: false }
 
