@@ -3003,7 +3003,10 @@ const backgroundVideos = [
   "/1f.mov",
   "/1g.mp4",
   "/1h.mp4",
-  "/17.mov"
+  "/17.mov",
+  "/carmen 1.mp4",
+  "/zola 1 .mp4",
+  "/amuri 1.mp4"
 ];
 
 const languageFlags = {
